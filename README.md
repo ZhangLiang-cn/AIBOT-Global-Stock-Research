@@ -42,7 +42,7 @@
 
 ## 使用边界与许可
 
-仅供研究参考，不构成投资建议。原包未附独立项目开源许可证；上游 a-stock-data、global-stock-data 为 Apache-2.0，Vibe-Research 为 MIT。实时数据依赖联网、授权及实际验收。
+本仓库原创集成代码采用 [MIT License](LICENSE)。上游 a-stock-data、global-stock-data 仍按 Apache-2.0，Vibe-Research 仍按 MIT；第三方组件与数据源不得因本仓库许可而重新授权。仅供研究参考，不构成投资建议；实时数据依赖联网、授权及实际验收。详见 [第三方组件声明](THIRD_PARTY_NOTICES.md)。
 
 本项目与 WorkBuddy 平台无隶属或官方背书关系；第三方组件按各自许可使用。客户端兼容性以实际安装运行结果为准。
 
@@ -69,6 +69,6 @@
 ## 联系作者
 
 **张亮｜AIBOT · 研发与探索**  
-邮箱：[lightzhangpro@gmail.com](mailto:lightzhangpro@gmail.com)
+邮箱：[578069230zl@gmail.com](mailto:578069230zl@gmail.com)
 
 如有项目使用问题、功能建议、技术交流或合作需求，可通过邮件联系；项目相关问题也可优先提交至本仓库 Issues。
