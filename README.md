@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="全球股票研究" />
+<img src="assets/repository-cover.svg" width="100%" alt="全球股票研究" />
 
 # 全球股票研究
 
@@ -14,19 +14,27 @@
 
 </div>
 
+---
+
+| 产品形态 | 安装包版本 | 维护方式 |
+| :--- | :--- | :--- |
+| WorkBuddy 技能 | `v1.0.2` | GitHub 源码与安装包 |
+
+[核心能力](#能做什么) · [安装与使用](#快速上手) · [许可与边界](#使用边界与许可) · [开源生态](#aibot-研发与探索)
+
 ## 能做什么
 
-### 市场数据
+| 核心能力 | 具体用途 |
+| :--- | :--- |
+| **市场数据** | 查询可用 A 股、港股、美股数据端点，使用统一取数脚本。 |
+| **基本面研究** | 整理公司、财务及行业信息，建立结构化的分析路径。 |
+| **研究报告** | 使用报告模板，核验来源与结果；集成固定版本的上游项目。 |
 
-查询可用 A 股、港股、美股数据端点，使用统一取数脚本。
+**典型工作流**
 
-### 基本面研究
-
-整理公司、财务及行业信息，建立结构化的分析路径。
-
-### 研究报告
-
-使用报告模板，核验来源与结果；集成固定版本的上游项目。
+```text
+明确研究对象 → 获取资料 → 证据核验 → 研究报告
+```
 
 ## 快速上手
 
@@ -50,25 +58,33 @@
 
 ## AIBOT · 研发与探索
 
-把 AI 能力做成真正可用的工具。由 [ZhangLiang-cn](https://github.com/ZhangLiang-cn) 维护。
+**一个开放的 AI 应用与工程工具生态。**
 
-**更多产品**
-
-[公文助手专业版](https://github.com/ZhangLiang-cn/AIBOT-Gongwen-Pro) · [AIBOT 文档中心](https://github.com/ZhangLiang-cn/AIBOT-Document-Center) · [论文助手专业版](https://github.com/ZhangLiang-cn/AIBOT-Thesis-Pro)
-
-[天机阁 · 紫微斗数](https://github.com/ZhangLiang-cn/AIBOT-Ziwei-Doushu) · [天机阁 · 四柱八字](https://github.com/ZhangLiang-cn/AIBOT-Bazi) · [岗位自动投递助手](https://github.com/ZhangLiang-cn/job-apply-assistant)
-
-**社区与官网**
-
-[www.aibotcn.com](https://www.aibotcn.com) · [www.sosoos.com](https://www.sosoos.com) · [www.ailnc.com](https://www.ailnc.com)
-
-[X · AIBOT｜研发与探索 @J4pFj](https://x.com/search?q=AIBOT%7C%E7%A0%94%E5%8F%91%E4%B8%8E%E6%8E%A2%E7%B4%A2%20%40J4pFj) · [GitHub 项目主页](https://github.com/ZhangLiang-cn?tab=repositories)
-
----
+| 产品系列 | 开源项目 |
+| :--- | :--- |
+| AI 基础设施 | [AIBOT Agent](https://github.com/ZhangLiang-cn/aibot-agent) · [ACX 平台](https://github.com/ZhangLiang-cn/acx-platform) · [ACX Skill](https://github.com/ZhangLiang-cn/ACX-Skill) |
+| 办公与研究 | [公文助手](https://github.com/ZhangLiang-cn/AIBOT-Gongwen-Pro) · [文档中心](https://github.com/ZhangLiang-cn/AIBOT-Document-Center) · [论文助手](https://github.com/ZhangLiang-cn/AIBOT-Thesis-Pro) |
+| 传统文化 | [紫微斗数](https://github.com/ZhangLiang-cn/AIBOT-Ziwei-Doushu) · [四柱八字](https://github.com/ZhangLiang-cn/AIBOT-Bazi) |
+| 浏览器工具 | [岗位投递助手](https://github.com/ZhangLiang-cn/job-apply-assistant) |
 
 ## 联系作者
 
-**张亮｜AIBOT · 研发与探索**  
-邮箱：[578069230zl@gmail.com](mailto:578069230zl@gmail.com)
+| 渠道 | 地址 |
+| :--- | :--- |
+| 作者 | 张亮 · AIBOT 研发与探索 |
+| 技术交流 / 合作 | [578069230zl@gmail.com](mailto:578069230zl@gmail.com) |
+| 品牌网站 | [aibotcn.com](https://www.aibotcn.com) · [sosoos.com](https://www.sosoos.com) · [ailnc.com](https://www.ailnc.com) |
+| 社区 | [GitHub](https://github.com/ZhangLiang-cn) · [X / AIBOT 研发与探索](https://x.com/search?q=AIBOT%7C%E7%A0%94%E5%8F%91%E4%B8%8E%E6%8E%A2%E7%B4%A2%20%40J4pFj) |
+| 问题反馈 | [Issues](https://github.com/ZhangLiang-cn/AIBOT-Global-Stock-Research/issues) |
 
-如有项目使用问题、功能建议、技术交流或合作需求，可通过邮件联系；项目相关问题也可优先提交至本仓库 Issues。
+提交反馈时，请附版本、运行环境及脱敏复现步骤；不要提交隐私资料或访问密钥。
+
+---
+
+<div align="center">
+
+**AIBOT · 研发与探索**
+
+[全部开源项目](https://github.com/ZhangLiang-cn?tab=repositories) · [关注本项目](https://github.com/ZhangLiang-cn/AIBOT-Global-Stock-Research) · [项目官网](https://www.aibotcn.com)
+
+</div>
